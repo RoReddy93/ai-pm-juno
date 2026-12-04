@@ -4,12 +4,10 @@
 
 ## Prototype link
 
-_The public share URL from your build tool._
+https://juno-pm.rohit-tippani93.chatgpt.site/
 
 _____
 
 ## What it demonstrates
 
-_The one flow this prototype proves._
-
-_____
+Creates a risk brief showing what are the focus areas highlighting what to act on today & decide / act later
