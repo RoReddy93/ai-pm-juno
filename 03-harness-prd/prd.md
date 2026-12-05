@@ -1,5 +1,3 @@
-# AI PRD · Juno
-
 ## Problem & user
 
 RocketShip PMs need to spot delivery blockers and customer commitments before standup. Juno prepares up to three cited risks with clickable evidence in a simulated Slack DM.
