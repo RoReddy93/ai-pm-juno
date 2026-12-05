@@ -14,12 +14,12 @@ The primary user is the PM reviewing risks before standup. The initial experienc
 
 | Surface | Specification |
 |---|---|
-| 01 Context | Approved RocketShip Slack channels, Jira projects, and linked Notion pages, filtered to the requesting PM's access. Changes reflected within 15 minutes. |
-| 02 Tools | Search and retrieve evidence, read triage memory, draft and verify a cited brief, and save PM-confirmed triage decisions. |
-| 03 Loop | Three evidence attempts maximum, six model turns maximum, then return verified findings and explicit gaps. Target p95 latency of 30 seconds and model cost of $0.12 per brief. |
-| 04 Memory | Team-scoped risk records and user-scoped triage preferences. Human corrections take precedence over model judgments. |
-| 05 Permissions | Read and internal draft are auto. Triage writes require explicit PM confirmation. Source-system writes and sends are blocked. |
-| 06 Verification | All factual claims supported by accessible Slack IDs or Jira keys, freshness checked, ambiguity flagged, and restricted requests handed off before output is displayed. |
+| 01 Context | Relevant Slack threads, Jira status, blockers, deadlines, and linked Notion docs, with source IDs and timestamps. |
+| 02 Tools | Search signals, retrieve source details, and generate a cited risk brief for PM review. |
+| 03 Loop | Proposed limit of three attempts to retrieve and verify evidence, then stop and flag unresolved gaps to the PM. |
+| 04 Memory | Persist risk IDs, PM decisions, dismissals, and snooze dates across sessions. |
+| 05 Permissions | Read approved sources and prepare internal drafts. Publishing, customer communications, and legal or contractual decisions require human handoff. |
+| 06 Verification | Every claim has a supporting Slack ID or Jira key, ambiguity is marked NEEDS CLARIFICATION, and no customer details or commitments are invented. |
 
 ## 01 Context · Data Requirements
 
